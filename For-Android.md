@@ -10,3 +10,4 @@
   - `TIMESPEC_TO_TIMEVAL`
 1. In Android.mk `LOCAL_CFLAGS += -DHAVE_PTHREADS`
 1. In Android.mk `LOCAL_CFLAGS += -DLIBUSB_DESCRIBE=\"1.0.9-28-g7634714\"`
+1. In `jni/usb/libusb/libusb/os/linux_usbfs.c`, return early from `op_init` fn.
