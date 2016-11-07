@@ -8,3 +8,5 @@
 1. Copy macros from Linux `sys/time.h` (Linux, not Android) to `jni/usb/libusb/config.h`
   - `TIMEVAL_TO_TIMESPEC`
   - `TIMESPEC_TO_TIMEVAL`
+1. In Android.mk `LOCAL_CFLAGS += -DHAVE_PTHREADS`
+1. In Android.mk `LOCAL_CFLAGS += -DLIBUSB_DESCRIBE=\"1.0.9-28-g7634714\"`
